@@ -2,10 +2,10 @@
 
 A custom-designed IoT development board built around the **ESP32-C3-02**, featuring USB-C connectivity, Li-ion battery charging, environmental sensing, audio input, and removable storage. Designed in KiCad.
 
-
-RAW.GITHUBUSERCONTENT.COM
-
 PCB front view
+
+![PCB front view](Front.png)
+
 
 Project overview
 This project is the complete design of a compact custom PCB for IoT applications. It integrates wireless connectivity, power management, sensors, and data storage on a single hardware platform.
@@ -29,7 +29,7 @@ PCB layout (.kicad_pcb) with component placement and routing
 Gerber files and drill files for manufacturing
 Bill of materials (BOM) for component procurement
 
-RAW.GITHUBUSERCONTENT.COM
+![PCB top view](TopDFM.png)
 
 PCB top view
 
